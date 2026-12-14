@@ -10,7 +10,8 @@ SU = sudo -u postgres
 endif
 
 import:
-	$(SU) createdb $(DB) || true
+	$(SU) dropdb --if-exists --force $(DB)
+	$(SU) createdb $(DB)
 	$(SU) psql -d $(DB) -f schema.sql
 	$(SU) psql -d $(DB) -f seed.sql
 
