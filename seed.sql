@@ -2,10 +2,10 @@
 -- PostgreSQL database dump
 --
 
-\restrict cLtc05SpRAWDqXnPx7Tw5a4ZW7ndQNoNXGN0FSioOZ1OwMHczPHYUaIG345Dezu
+\restrict 2F0UGM0NA84MmvlRFXBaPxLHotp4wZiIZQUobAabE5bEObGw3eURoGykWNIwgyX
 
--- Dumped from database version 18.6
--- Dumped by pg_dump version 18.6
+-- Dumped from database version 19.0 (Homebrew)
+-- Dumped by pg_dump version 19.0 (Homebrew)
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -20,10 +20,82 @@ SET client_min_messages = warning;
 SET row_security = off;
 
 --
+-- Data for Name: USER; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: movie_list; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: comment; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: follows; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
 -- Data for Name: hello_world; Type: TABLE DATA; Schema: public;
 --
 
 INSERT INTO public.hello_world (id, message) VALUES (1, 'Hello, world!');
+
+
+--
+-- Data for Name: is_friend; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: movie; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: is_part_of; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: staff; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: part_of; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: premium_user; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: payment_info; Type: TABLE DATA; Schema: public;
+--
+
+
+
+--
+-- Data for Name: react; Type: TABLE DATA; Schema: public;
+--
+
 
 
 --
@@ -37,5 +109,5 @@ SELECT pg_catalog.setval('public.hello_world_id_seq', 1, true);
 -- PostgreSQL database dump complete
 --
 
-\unrestrict cLtc05SpRAWDqXnPx7Tw5a4ZW7ndQNoNXGN0FSioOZ1OwMHczPHYUaIG345Dezu
+\unrestrict 2F0UGM0NA84MmvlRFXBaPxLHotp4wZiIZQUobAabE5bEObGw3eURoGykWNIwgyX
 
