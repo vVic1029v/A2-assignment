@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict YKnNVgKPURKvJSSI0NtJAb3oJAAyIEy7IgGzNRVcXnXe6yXoXSJQNzA6lg5eQls
+\restrict 4CuTy05aID0nW9KTz8CXytXvRY1a7BNLVekINxeus6fFs8ftKcAxk6GqCJCToR9
 
 -- Dumped from database version 18.6
 -- Dumped by pg_dump version 18.6
@@ -37,5 +37,5 @@ SELECT pg_catalog.setval('public.hello_world_id_seq', 1, true);
 -- PostgreSQL database dump complete
 --
 
-\unrestrict YKnNVgKPURKvJSSI0NtJAb3oJAAyIEy7IgGzNRVcXnXe6yXoXSJQNzA6lg5eQls
+\unrestrict 4CuTy05aID0nW9KTz8CXytXvRY1a7BNLVekINxeus6fFs8ftKcAxk6GqCJCToR9
 

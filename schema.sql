@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 4dXPaqOvuIw4NKEmaWhgdGhXaoqJ8aVCiDN2Ua7kWAj0SidtfczN6Z05Q47XZsn
+\restrict 9uilUq11vCkGQmYhsgZ6YshYHYf0IARPsUP3Jf3IoheRcQfjEnujQPFW6eFtMDH
 
 -- Dumped from database version 18.6
 -- Dumped by pg_dump version 18.6
@@ -76,5 +76,5 @@ ALTER TABLE ONLY public.hello_world
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 4dXPaqOvuIw4NKEmaWhgdGhXaoqJ8aVCiDN2Ua7kWAj0SidtfczN6Z05Q47XZsn
+\unrestrict 9uilUq11vCkGQmYhsgZ6YshYHYf0IARPsUP3Jf3IoheRcQfjEnujQPFW6eFtMDH
 
