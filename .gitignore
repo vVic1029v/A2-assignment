@@ -1,0 +1,4 @@
+.pgdata/
+.pgsock/
+.pgdata.log
+*.tmp
